@@ -99,20 +99,37 @@ PronounsAPI.getInstance().getDecorationResourcePack(uuid); // Returns the resour
 ```
 
 Resource Pack character cheat sheet:
+
 Space = "pride"
+
 ! = "pride_bi"
+
 " = "pride_pan"
-# = "pride_trans"
+
+\# = "pride_trans"
+
 $ = "pride_lesbian"
+
 % = "nighttime"
+
 & = "daytime"
+
 ' = "cogs"
+
 ( = "donator_aurora"
+
 ) = "donator_warmth"
-* = "donator_blossom"
-+ = "donator_ribbon"
+
+\* = "donator_blossom"
+
+\+ = "donator_ribbon"
+
 , = "donator_star"
-- = "donator_strawberry"
+
+\- = "donator_strawberry"
+
 . = "df_kanin"
+
 / = "df_plume"
+
 0 = "catgirl_chief"
