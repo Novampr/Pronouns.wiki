@@ -1,6 +1,6 @@
 | Platform       | Plugin/Mod support         | Resource Pack support                                                          |
 |----------------|----------------------------|--------------------------------------------------------------------------------|
-| Fabric         | Full support               | Built-in (Client required, otherwise manual)                                   |
+| Fabric         | Full support               | Built-in with client mod, otherwise manual                                     |
 | Paper          | Full support               | Manual                                                                         |
 | Minestom       | Full support               | Manual                                                                         |
 | Sponge         | Full support               | Manual                                                                         |
