@@ -1,40 +1,40 @@
-# Fabric
-- Fully supported mod
-- Resource pack:
-    - Built-in with client mod
-    - Can be manually applied to the server
+# Version 1
+## Full support
+The following have a plugin/mod and have resource pack compatibility:
+- Fabric/Quilt
+  - Client mod adds the pack automatically 
+- Paper
+- Minestom
+- Sponge
+- Velocity
 
-# Paper
-- Fully supported plugin
-- Resource pack:
-    - Can be manually applied to the server
+## Resource Pack support
+The following do not have support for a plugin or mod but can use the resource pack:
+- Bungeecord
+- Spigot (Bukkit)
+- NeoForge
+- MinecraftForge
+- Meep
+- Vanilla
 
-# Minestom
-- Fully supported library
-- Resource pack:
-    - Can be manually applied to the server
+# Version 2
+## Full support
+The following have a supported plugin/mod and resource pack support:
+- Paper
+- Sponge
+- Meep
+- Minestom
+- Velocity
+- Bungeecord
+- Fabric/Quilt
+  - Client mod adds the pack automatically 
+- NeoForge
+  - Client mod adds the pack automatically 
 
-# Sponge
-- Fully supported plugin
-- Resource pack:
-    - Can be manually applied to the server
+## Resource Pack support
+The following can use the resource pack with support:
+- Spigot (Bukkit)
+- MinecraftForge
+- Vanilla
 
-# Velocity
-- Fully supported plugin
-- Resource pack:
-    - Can be manually applied to the server (You should put the resource pack on your backend server however)
-
-# Bungee
-- No supported plugin
-- Resource pack:
-    - Can be manually applied to the server (You should put the resource pack on your backend server however)
-
-# Bukkit (Spigot)
-- No supported plugin (Use [PaperMC](https://papermc.io/software/paper))
-- Resource pack:
-    - Can be manually applied to the server
-
-# Neoforge/Forge
-- No supported mod (Use [Fabric](https://fabricmc.net))
-- Resource pack:
-    - Can be manually applied to the server
+Anything listed will need to have the resource pack applied on the server unless specified
